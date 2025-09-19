@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video 05</title>
+  </head>
+  <body>
+    <header>
+      <h1>HTML Forms From Beginner to Advance</h1>
+      <nav>
+        <a href="index.html">Home</a>   |
+        <a href="video2.html">Lecture 1</a>   | <a href="video3.html">Lecture 2</a>     |
+        <a href="video4.html">Lecture 3</a>   | <a href="video5.html">Lecture 4</a>     |
+        <a href="video6.html">Lecture 5</a>   |
+        <a href="about.html">About</a>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <section id="sources">
+        <br />
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/a4j9R_DvZ8M?si=PSsk0tBMM9oNsTl2"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <p>
+          Class Notes :
+          <a
+            href="https://www.notion.so/Forms-in-HTML-2643a78e0e2280ddadb4c7151cfb3c5f"
+            >Click here</a
+          >
+        </p>
+        <p>
+          Code Link :
+          <a
+            href="https://github.com/coderarmy-notes/mern-stack-course/tree/main/01HTML/Day04"
+            >Click here</a
+          >
+        </p>
+      </section>
+      <hr>
+      <section>
+        <h2>Topics Covered</h2>
+        <ul>
+          <li><a href="#form">Form</a></li>
+          <li><a href="#types">Input-types</a></li>
+          <li><a href="#textarea">Textarea</a></li>
+          <li><a href="#select">Select</a></li>
+          <li><a href="#option">Option</a></li>
+          <li><a href="#button">Button</a></li>
+        </ul>
+      </section>
+      <br />
+      <hr />
+      <section id="form">
+        <h3>What is an HTML Form ? <a href="https://youtu.be/a4j9R_DvZ8M?si=rtap08DrhL_5AzDG">1:22</a></h3>
+        <p>
+          An HTML form is a section of a web page that allows users to input
+          data and send it to a server for processing. Forms are commonly used
+          for things like logging in, signing up, searching, submitting
+          feedback, etc.
+        </p>
+        <h3>Form Tag ? <a href="https://youtu.be/a4j9R_DvZ8M?si=u6IXV8i_i7IBr9UN">3:18</a></h3>
+              <p>&lt;form action="/submit" method="post"&gt;</p>
+              <p>&lt;/form&gt;</p>
+              <h3>Input Tag ?<a href="https://youtu.be/a4j9R_DvZ8M?si=u6IXV8i_i7IBr9UN">3:34</a></h3>
+              <p>This is the most common form tag. It's a self-closing tag that creates an input field. Its behavior changes based on its type attribute.</p>
+        <h3>What Are Radio Buttons in HTML ?<a href="https://youtu.be/a4j9R_DvZ8M?si=u6IXV8i_i7IBr9UN">21:53</a></h3>
+        <p>
+          <strong>Radio buttons</strong> in HTML are used when you want the user to select only one option from a list of predefined choices.
+          They are created using the <code>&lt;input type="radio"&gt;</code> element.
+          All radio buttons in a group must have the same <code>name</code> attribute to be treated as a group.
+        </p>
+        <h3>What Are Checkboxes in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=u6IXV8i_i7IBr9UN">30:29</a></h3>
+        <p>
+          <strong>Checkboxes</strong> in HTML are used when you want the user to select one or more options from a list of choices.
+          They are created using the <code>&lt;input type="checkbox"&gt;</code> element.
+          Each checkbox is independent, meaning multiple checkboxes can be selected at the same time.
+        </p>
+         <h3>What Is the Placeholder Attribute in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">37:28</a></h3>
+        <p>
+          The <strong>placeholder</strong> attribute in HTML is used to provide a short hint or description inside form fields
+          (such as input or textarea) that disappears when the user starts typing.
+          It helps users understand what kind of input is expected.
+        </p>
+      </section><hr>
+      <section id="types">
+       <h3>What Is <code>&lt;input type="date"&gt;</code> in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">39:21</a></h3>
+        <p>
+          The <strong>&lt;input type="date"&gt;</strong> element in HTML allows users to select a date from a calendar popup.
+          It is used in forms where date input is required, such as birthdays, event dates, or bookings.
+        </p>
+        <h3>What Is <code>&lt;input type="file"&gt;</code> in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">41:02</a></h3>
+        <p>
+          The <strong>&lt;input type="file"&gt;</strong> element in HTML is used to allow users to upload one or more files from their device.
+          When clicked, it opens the file browser dialog for file selection.
+        </p>
+        <h3>What Is <code>&lt;input type="email"&gt;</code> in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">42:35</a></h3>
+        <p>
+          The <strong>&lt;input type="email"&gt;</strong> element in HTML is used to collect email addresses from users.
+          It automatically checks that the input follows the correct email format (e.g., <code>example@domain.com</code>) before allowing form submission.
+        </p>
+      </section><hr>
+      <section id="textarea">
+        <h3>What Is the <code>&lt;textarea&gt;</code> Tag in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">43:53</a></h3>
+        <p>
+          The <strong>&lt;textarea&gt;</strong> tag in HTML is used to create a multi-line text input field, where users can enter longer messages or paragraphs.
+          Unlike the <code>&lt;input&gt;</code> tag, which is typically single-line, <code>&lt;textarea&gt;</code> allows multiple lines of input.
+        </p>
+      </section><hr>
+      <section id="select">
+         <h3>What Is the <code>&lt;select&gt;</code> Tag in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">46:45</a></h3>
+        <p>
+          The <strong>&lt;select&gt;</strong> tag in HTML is used to create a drop-down list, allowing users to choose one (or multiple) options from a list.
+          Each option inside the select menu is defined using the <code>&lt;option&gt;</code> tag.
+        </p>
+      </section><hr>
+      <section id="option">
+         <h3>What Is the <code>&lt;option&gt;</code> Tag in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">47:19</a></h3>
+          <p>
+            The <strong>&lt;option&gt;</strong> tag in HTML is used to define an item in a <code>&lt;select&gt;</code> dropdown list.
+            Each <code>&lt;option&gt;</code> represents a single choice the user can select.
+          </p>
+      </section><hr>
+      <section id="button">
+         <h3>What Is the <code>&lt;button&gt;</code> Tag in HTML ? <a href="https://youtu.be/a4j9R_DvZ8M?si=2NpJHn3D2r8abdGG">53:53</a></h3>
+          <p>
+            The <strong>&lt;button&gt;</strong> tag in HTML is used to create a clickable button.
+            It can be used to submit forms, reset form fields, or trigger custom JavaScript actions.
+          </p>
+      </section><hr>
+    </main>
+     <footer>
+      <p>&copy; 2025 Coder Army. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video 04</title>
+  </head>
+  <body>
+    <header>
+      <h1>File Path in HTML | HTML BoilerPlate Code | DIV + Class + ID</h1>
+      <nav>
+        <a href="index.html">Home</a>   |
+        <a href="video2.html">Lecture 1</a>   | <a href="video3.html">Lecture 2</a>     |
+        <a href="video4.html">Lecture 3</a>   | <a href="video5.html">Lecture 4</a>     |
+        <a href="video6.html">Lecture 5</a>   |
+        <a href="about.html">About</a>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/k78lNSAB8VY?si=s92tuAQdQnfmcJpY"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <p>
+        Class Notes :
+        <a
+          href="https://youtu.be/k78lNSAB8VY?si=7kKeLSrGYeD8ZSu-"
+          target="_blank"
+          >Click me</a
+        >
+      </p>
+      <p>
+        Code Link :
+        <a
+          href="https://github.com/coderarmy-notes/mern-stack-course/tree/main/01HTML/Day03"
+          target="_blank"
+          >Click me</a
+        >
+      </p>
+      <br />
+      <hr />
+      <h2>Topic's Coverd</h2>
+      <ul>
+        <li><a href="#file-path">File-Path</a></li>
+        <li><a href="#BoilerPlate">BoilerPlate</a></li>
+        <li><a href="#tags">Tags</a></li>
+      </ul><hr>
+      <section id="file-path">
+        <h2>Understanding File Paths</h2>
+        <p>
+          ===> A file path in HTML tells the browser where to find a file, like
+          an image, CSS file, or another HTML page.
+        </p>
+        <h2>Types of File Paths</h2>
+        <ol>
+          <li>Relative Path</li>
+          <li>Absolute Path</li>
+        </ol><hr>
+        <h3>Realtive Paths</h3>
+        <p>
+          ===> A relative file path gives directions to a file starting from the
+          location of the file you are currently in. You will use this 99% of
+          the time for linking your own files together (images, CSS, other HTML
+          pages).
+        </p>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirHOTIKEipwTxkpKd80-wWgicT2hQC-XWrw&s"
+          alt="relative-path"
+        /> <hr>
+        <h3>Absolute Path</h3>
+        <p>
+          ===> An absolute file path gives the full, complete URL to a resource
+          on the web. It starts with http:// or https://.
+        </p>
+        <img
+          src="https://agrtech.com.au/wp-content/uploads/2021/04/AbsolutePath.png.webp"
+          alt="Absolute"
+          border="1"
+          width="300"
+          height="215"
+        /> <hr>
+      </section><br><hr>
+      <section id="BoilerPlate">
+        <h2>Why Use Boilerplate Code</h2>
+        <p>
+          ===> The solution is to create a standard, universal starting
+          template—a boilerplate. This is a block of code that you will start
+          every single HTML file with. It's not something you need to reinvent
+          each time; you just copy-paste it and fill in the blanks.
+        </p>
+        <img
+          src="https://miro.medium.com/v2/1*c3oRfXVw7rrH0UAsCSEAUg.png"
+          alt="img"
+          width="475"
+          height="275"
+        /> <hr>
+        <h1>HTML Boilerplate Code Explanation</h1>
+
+        <table border="1">
+          <tr>
+            <th>Line</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td><code>&lt;!DOCTYPE html&gt;</code></td>
+            <td>Tells the browser this is an HTML5 document.</td>
+          </tr>
+          <tr>
+            <td><code>&lt;html lang="en"&gt;</code></td>
+            <td>
+              Starts the HTML document. <code>lang="en"</code> sets the language
+              to English.
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;head&gt;</code></td>
+            <td>
+              Contains <strong>information about the page</strong> (not shown on
+              screen).
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+            <td>
+              Sets character encoding (supports most characters & symbols).
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;meta name="viewport" ...&gt;</code></td>
+            <td>Makes the page responsive on all devices.</td>
+          </tr>
+          <tr>
+            <td><code>&lt;title&gt;</code></td>
+            <td>Sets the page's title (shown in browser tab).</td>
+          </tr>
+          <tr>
+            <td><code>&lt;body&gt;</code></td>
+            <td>
+              This is where <strong>your visible content</strong> (like text,
+              images, links) goes.
+            </td>
+          </tr>
+        </table>
+      </section><br><hr>
+      <section id="tags">
+        <h2>Div tag</h2>
+        <p>===> The <div> tag in HTML is used to group content together.It stands for "division", and it doesn't show anything by itself — it's mostly used to organize or style sections of your page.</p> <hr>
+        <h2>Class in HTML</h2>
+        <ul>
+          <li>Used to group multiple elements under the same name.</li>
+          <li>Helpful when you want to apply the same CSS style to multiple elements.</li>
+        </ul><hr>
+        <h2>id in HTML</h2>
+        <ul>
+          <li>Used to uniquely identify one element on a page.</li>
+          <li>Each id must be unique – can be used only once per page.</li>
+        </ul><hr>
+        <h2>HTML <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> Tags</h2>
+
+        <table border="1">
+          <tr>
+            <th>Tag</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td><code>&lt;header&gt;</code></td>
+            <td>
+              Defines the top area of a webpage or section.<br>
+              Commonly contains logo, navigation, or heading.
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;main&gt;</code></td>
+            <td>
+              Represents the main content of the page.<br>
+              Only one <code>&lt;main&gt;</code> per page should be used.
+            </td>
+          </tr>
+          <tr>
+            <td><code>&lt;footer&gt;</code></td>
+            <td>
+              Defines the bottom part of a webpage or section.<br>
+              Usually includes copyright, contact info, or useful links.
+            </td>
+          </tr>
+        </table>
+      </section><br><hr>
+    </main>
+    <footer>
+      <p>&copy; 2025 Coder Army. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
